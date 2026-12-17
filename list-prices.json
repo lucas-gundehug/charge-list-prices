@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T05:57:25Z",
+  "generatedAt": "2026-12-17T15:07:59Z",
   "prices": [
     {
       "operator": "OK",
@@ -9,14 +9,14 @@
       "dc": 4.99,
       "priceDate": "2026-12-17",
       "sourceUrl": "https://www.ok.dk/privat/produkter/opladning/ude/ladestander-priser",
-      "fetchedAt": "2026-12-17T05:57:25Z"
+      "fetchedAt": "2026-12-17T15:07:59Z"
     },
     {
       "operator": "Circle K",
-      "dc": 4.99,
-      "priceDate": "2026-12-08",
+      "dc": 5.29,
+      "priceDate": "2026-12-17",
       "sourceUrl": "https://www.circlek.dk/opladning/pris",
-      "fetchedAt": "2026-12-17T05:57:25Z"
+      "fetchedAt": "2026-12-17T15:07:59Z"
     }
   ]
 }
